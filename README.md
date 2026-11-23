@@ -104,3 +104,16 @@ This project uses **PostgreSQL SQL**, not Oracle PL/SQL. Import `database/schema
 ### Important production checklist
 
 The bundled holiday list is a starter sample and must be reviewed by HR. Tax/PF calculations are editable amounts, not a statutory payroll engine. Before production, configure real salary structures, verify tax and statutory deductions with a payroll professional, configure an SMS provider, use HTTPS, rotate JWT/demo secrets, and test backups/access permissions.
+
+
+### Password
+VM Time Clock Admin
+https://www.figma.com/proto/yDqohroR8zfa70hrmw1ZcM/Timeclock-s8.9?node-id=244-8601&t=2y4q6uRcdh7yDQe5-0&scaling=min-zoom&content-scaling=fixed&page-id=176%3A4778&starting-point-node-id=220%3A991
+ 
+ 
+VM Time Clock User 
+https://www.figma.com/proto/yDqohroR8zfa70hrmw1ZcM/Timeclock-s8.9?node-id=285-971&t=2y4q6uRcdh7yDQe5-0&scaling=min-zoom&content-scaling=fixed&page-id=176%3A4778&starting-point-node-id=220%3A991
+
+Figma pass
+creatives@vereigenmedia.com
+Vere!gen$456
